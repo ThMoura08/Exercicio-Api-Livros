@@ -4,7 +4,7 @@ const livroController = require('../controller/livroController.js');
 
 const app = express();
 
-const PORTA = 3000;
+const PORTA = process.env.PORT;
 
 app.use(express.json());
 
